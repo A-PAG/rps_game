@@ -19,9 +19,20 @@ function getComputerChoice() {
   }
 }
 
+//Create a function called getHumanChoice
+
 function getHumanChoice() {
-    let answer = String(prompt("Choose rock, paper, scissors.", "rock"))
-    return answer;
+  //Create a variable that takes user input from prompt and converts into a string.
+
+  let answer = String(prompt("Choose rock, paper, scissors.", "rock"));
+
+  //Return answer
+  return answer;
 }
+
+//Create two global variables that take human and computer score, initialize them with 0
+
+let humanScore = 0
+let computerScore = 0
 
 console.log(getHumanChoice());
