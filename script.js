@@ -37,9 +37,6 @@ let computerScore = 0;
 
 // Create a playRound function that takes two parameters
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
-
 function playGame() {
   for (let i = 0; i <= 4; i++) {
     const humanSelection = getHumanChoice();
@@ -48,14 +45,7 @@ function playGame() {
     console.log(humanScore + " : " + computerScore)
   }
 
-  if (humanScore > computerScore) {
-    console.log("You win. Play again!");
-  } else {
-    console.log("Aww, you lost! Try again!");
-  }
-}
-
-function playRound(humanChoice, computerChoice) {
+  function playRound(humanChoice, computerChoice) {
   //   Make the human input case insensitive by turning everything to lower case
 
   humanChoice = humanChoice.toLowerCase();
@@ -91,5 +81,14 @@ function playRound(humanChoice, computerChoice) {
     computerScore++;
   }
 }
+
+  if (humanScore > computerScore) {
+    console.log("You win. Play again!");
+  } else {
+    console.log("Aww, you lost! Try again!");
+  }
+}
+
+
 
 playGame();
