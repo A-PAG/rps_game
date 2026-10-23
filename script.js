@@ -1,13 +1,13 @@
-// Create a function called getComputerChoice
+// I want to play against computer
+// but computer dumb :( so i have to tell it to
+// generate a random number from 1 to 3, save it
+// so it doesnt forget and depending on the random number generated, it
+// chooses rock, paper or scissors.
 
 function getComputerChoice() {
-  // Create a variable that generates a random number
+  let randomNumber = Math.floor(Math.random() * 3) + 1;
 
-  let randomNum = Math.floor(Math.random() * 3) + 1;
-
-  // Create a switch statement, that uses randomNum as a parameter
-
-  switch (randomNum) {
+  switch (randomNumber) {
     case 1:
       return "rock";
       break;
@@ -16,19 +16,21 @@ function getComputerChoice() {
       break;
     case 3:
       return "scissors";
+      break;
   }
 }
 
-//Create a function called getHumanChoice
+// i super smart, so
+// i make computer ask me for my choice, but computer
+// dumb so it forgets :((, so i make computer save it
+//   in a variable for keeps.
 
 function getHumanChoice() {
-  //Create a variable that takes user input from prompt and converts into a string.
-
-  let answer = prompt("Choose rock, paper, scissors.", "rock");
-
-  //Return answer
-  return answer;
+  let humanPrompt = prompt("Choose rock, paper, scissors.", "");
+  return humanPrompt;
 }
+
+
 
 // Create two global variables that take human and computer score, initialize them with 0
 
@@ -42,45 +44,45 @@ function playGame() {
     const humanSelection = getHumanChoice();
     const computerSelection = getComputerChoice();
     playRound(humanSelection, computerSelection);
-    console.log(humanScore + " : " + computerScore)
+    console.log(humanScore + " : " + computerScore);
   }
 
   function playRound(humanChoice, computerChoice) {
-  //   Make the human input case insensitive by turning everything to lower case
+    //   Make the human input case insensitive by turning everything to lower case
 
-  humanChoice = humanChoice.toLowerCase();
+    humanChoice = humanChoice.toLowerCase();
 
-  //   Write an if-else statement that evaluates between human choice and computer choise
-  //   and print a message if wins, change or leave humanScore and computerScore variable
+    //   Write an if-else statement that evaluates between human choice and computer choise
+    //   and print a message if wins, change or leave humanScore and computerScore variable
 
-  if (
-    (humanChoice === "rock" && computerChoice === "scissors") ||
-    (humanChoice === "paper" && computerChoice === "rock") ||
-    (humanChoice === "scissors" && computerChoice === "paper")
-  ) {
-    console.log(
-      "You win!" +
-        " " +
-        humanChoice[0].toUpperCase() +
-        humanChoice.slice(1) +
-        " beats " +
-        computerChoice,
-    );
-    humanScore++;
-  } else if (humanChoice === computerChoice) {
-    console.log("It's a tie!");
-  } else {
-    console.log(
-      "You lose!" +
-        " " +
-        computerChoice[0].toUpperCase() +
-        computerChoice.slice(1) +
-        " beats " +
-        humanChoice,
-    );
-    computerScore++;
+    if (
+      (humanChoice === "rock" && computerChoice === "scissors") ||
+      (humanChoice === "paper" && computerChoice === "rock") ||
+      (humanChoice === "scissors" && computerChoice === "paper")
+    ) {
+      console.log(
+        "You win!" +
+          " " +
+          humanChoice[0].toUpperCase() +
+          humanChoice.slice(1) +
+          " beats " +
+          computerChoice,
+      );
+      humanScore++;
+    } else if (humanChoice === computerChoice) {
+      console.log("It's a tie!");
+    } else {
+      console.log(
+        "You lose!" +
+          " " +
+          computerChoice[0].toUpperCase() +
+          computerChoice.slice(1) +
+          " beats " +
+          humanChoice,
+      );
+      computerScore++;
+    }
   }
-}
 
   if (humanScore > computerScore) {
     console.log("You win. Play again!");
@@ -88,7 +90,5 @@ function playGame() {
     console.log("Aww, you lost! Try again!");
   }
 }
-
-
 
 playGame();
