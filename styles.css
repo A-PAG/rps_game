@@ -1,0 +1,159 @@
+/* Custom typography: ITC Avant Garde Gothic */
+
+@font-face {
+  font-family: "ITC Avant Garde Gothic Bold";
+  src:
+    local("ITC Avant Garde Gothic Bold"),
+    local("ITC-Avant-Garde-Gothic-Bold"),
+    url("font/ITCAvantGardeStd-Bold.woff2"),
+    url("font/ITCAvantGardeStd-Bold.woff") format("woff"),
+    url("font/ITCAvantGardeStd-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ITC Avant Garde Std Bk";
+  src: url("ITCAvantGardeStd-Demi.eot");
+  src:
+    local("ITC Avant Garde Gothic Std Demi"),
+    local("ITCAvantGardeStd-Demi"),
+    url("font/ITCAvantGardeStd-Demi.eot") format("embedded-opentype"),
+    url("font/ITCAvantGardeStd-Demi.woff2") format("woff2"),
+    url("font/ITCAvantGardeStd-Demi.woff") format("woff"),
+    url("font/ITCAvantGardeStd-Demi.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ITC Avant Garde Std Md";
+  src: url("ITCAvantGardeStd-Md.eot");
+  src:
+    local("ITC Avant Garde Gothic Std Medium"),
+    local("ITCAvantGardeStd-Md"),
+    url("font/ITCAvantGardeStd-Md.eot") format("embedded-opentype"),
+    url("font/ITCAvantGardeStd-Md.woff2") format("woff2"),
+    url("font/ITCAvantGardeStd-Md.woff") format("woff"),
+    url("font/ITCAvantGardeStd-Md.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  margin: 30px;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#score-display {
+  height: 124px;
+  width: 81px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 0.9;
+}
+
+.score {
+  font-size: 96px;
+  margin: 0;
+  font-family: "ITC Avant Garde Gothic Bold";
+}
+
+.identifier {
+  font-family: "ITC Avant Garde Std Bk";
+  font-size: 24px;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.player {
+  color: #db0000;
+}
+
+.computer {
+  color: #737373;
+}
+
+#playing-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100vh;
+  align-items: center;
+}
+
+.hands {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.computer {
+  align-items: start;
+}
+
+#player-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.human {
+  align-items: baseline;
+}
+
+img {
+  height: fit-content;
+}
+
+#round-display {
+  font-family: "ITC Avant Garde Gothic Bold";
+  font-size: 36px;
+  color: #576e57;
+}
+
+#buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 110px;
+}
+
+.choice {
+  font-size: 16px;
+  font-family: "ITC Avant Garde Std Md";
+  color: #fff;
+  border: none;
+  border-radius: 18px;
+  padding: 10px 30px;
+}
+
+#rock {
+  background-color: #ff0b0b;
+}
+
+#rock:hover {
+  background-color: #d61111;
+}
+
+#paper {
+  background-color: #9f8400;
+}
+
+#paper:hover {
+  background-color: #8b7923;
+}
+
+#scissors {
+  background-color: #0d9500;
+}
+
+#scissors:hover {
+  background-color: #24761c;
+}
