@@ -81,6 +81,8 @@ function playRound(humanChoice, computerChoice) {
 function resetScore() {
   humanScore = 0;
   computerScore = 0;
+  roundDisplay.textContent = "Round 2";
+  roundDisplay.style.color = "#576e57";
 }
 
 function playGame() {
