@@ -1,13 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rock, Paper, Scissors</title>
+
+    <!-- JS link -->
     <script defer src="script.js"></script>
+
+    <!-- CSS link -->
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    
-   
+
+    <!-- Player Score Showcase -->
+    <div id="score-display">
+        <h1 class="score player">0</h1>
+        <h2 class="identifier player">Player</h2>
+    </div>
+
+    <!-- Playing Area -->
+    <div id="playing-area">
+        <!-- Computer Hands -->
+        <div class="hands computer">
+            <img src="images/computer-scissors.svg" alt="">
+            <img src="images/computer-paper.svg" alt="">
+            <img src="images/computer-rock.svg" alt="">
+        </div>
+
+        <!-- Round Number -->
+        <p id="round-display">Round 1</p>
+
+        <div id="player-buttons">
+            <!-- Human Hands -->
+            <div class="hands human">
+                <img src="images/player_rock.svg" alt="">
+                <img src="images/player_paper.svg" alt="">
+                <img src="images/player_scissors.svg" alt="">
+            </div>
+
+            <div id="buttons">
+                <button class="choice" id="rock" >Rock</button>
+                <button class="choice" id="paper" >Paper</button>
+                <button class="choice" id="scissors" >Scissors</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Computer Score Showcase -->
+
+    <div id="score-display">
+        <h1 class="score computer">0</h1>
+        <h2 class="identifier computer">Computer</h2>
+    </div>
+
+
 </body>
+
 </html>
