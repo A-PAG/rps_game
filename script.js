@@ -78,10 +78,12 @@ function playRound(humanChoice, computerChoice) {
   }
 }
 
+let round = 1
+
 function resetScore() {
   humanScore = 0;
   computerScore = 0;
-  roundDisplay.textContent = "Round 2";
+  roundDisplay.textContent = `Round ${++round}`;
   roundDisplay.style.color = "#576e57";
 }
 
